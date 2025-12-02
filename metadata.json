@@ -1,0 +1,7 @@
+{
+  "name": "Küçük Şifre Çözücü",
+  "description": "Okul öncesi çocuklar için görsel oluşturma, mantık ipuçları çözme ve yapay zeka yardımcısıyla etkileşim kurma oyunu.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
